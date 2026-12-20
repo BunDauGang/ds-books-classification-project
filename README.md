@@ -1,6 +1,6 @@
 # Fiction vs Nonfiction Book Classification
 
-Course project for the Data Science.
+Course project for the Data Science course at Åbo Akademi University (autumn 2026), grade 5/5.
 
 **Authors:** Khanh Hung Doan, Nhat Quang Bui, Doan Nhan Ta, Trung Minh Vu Nguyen
 
@@ -11,7 +11,7 @@ This repository contains the code, data and results for the project report. The 
 | Report section | Code | Outputs |
 |---|---|---|
 | Data Scraping | `src/scrape.py` | `data/raw/books_raw.csv`, `data/raw/images/` |
-| Data Cleaning and Analysis | `notebooks/cleaning_eda.ipynb` | `data/clean/books_clean.csv`, `data/clean/cleaning_log.md`, `report/desc_length_by_category.png` |
+| Data Cleaning and Analysis | `notebooks/b_cleaning_eda.ipynb` | `data/clean/books_clean.csv`, `data/clean/cleaning_log.md`, `report/desc_length_by_category.png` |
 | Feature Engineering | `notebooks/c_features.ipynb` | `data/features/*.csv`, `data/features/feature_notes.md` |
 | Model Training and Evaluation | `notebooks/d_modeling.ipynb` | `data/features/split.csv`, `results/` |
 
@@ -36,7 +36,7 @@ jupyter notebook
 
 Run the notebooks in this order, each with **Kernel → Restart Kernel and Run All Cells**:
 
-1. `notebooks/cleaning_eda.ipynb`
+1. `notebooks/b_cleaning_eda.ipynb`
 2. `notebooks/c_features.ipynb`
 3. `notebooks/d_modeling.ipynb`
 
